@@ -1,5 +1,8 @@
 # Mighty Pawn
 
-Pages for the Android chess game for kids **Mighty Pawn** («Могучая пешка»), served by GitHub Pages:
+A free chess game for kids, **Mighty Pawn** («Могучая пешка»), served by GitHub Pages:
 
-- [Privacy policy](https://chernousovatatiana.github.io/mighty-pawn/privacy-policy.html)
+- [Play](https://perchun-tatiana.github.io/mighty-pawn/play/)
+- [Privacy policy](https://perchun-tatiana.github.io/mighty-pawn/privacy-policy.html)
+
+`play/` is the built game; it is replaced as a whole with every version.
